@@ -1,0 +1,21 @@
+# IDEs & Editors
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Build & Compiled files
+target/
+bin/
+*.class
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Kafka local logs / data & distribution archives
+/kafka_2.13-3.9.1/
+*.tgz
+logs/
