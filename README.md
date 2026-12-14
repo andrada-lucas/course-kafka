@@ -45,5 +45,5 @@ Production-ready configuration and integration using Spring Boot 3.x and Spring 
 
 ## 👤 Author
 
-**Lucas Andrada**
-* GitHub: [@andrada-lucas](https://github.com/andrada-lucas)
+Developed by **Lucas Andrada**  
+GitHub: [@andrada-lucas](https://github.com/andrada-lucas)
